@@ -1,0 +1,37 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated datasets & large model checkpoints (keep README/gitkeep)
+datasets/raw/*.npz
+datasets/raw/*.csv
+datasets/processed/*.npz
+datasets/processed/*.csv
+results/figures/*.png
+results/figures/*.html
+results/models/*.pt
+results/models/*.joblib
+results/reports/*.csv
+results/reports/*.json
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+{
+  "num_trials": 6,
+  "ai_model_used": "MLP Neural Network",
+  "stages": [
+    "1. SISO",
+    "2. MIMO",
+    "3. MIMO + Conventional BF",
+    "4. MIMO + Advanced BF (MMSE)",
+    "5. MIMO + 3D Ray Tracing",
+    "6. AI-Optimized (MIMO+BF+RT)"
+  ]
+}

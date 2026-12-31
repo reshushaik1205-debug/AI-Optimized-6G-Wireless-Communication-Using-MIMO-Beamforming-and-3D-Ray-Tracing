@@ -1,0 +1,41 @@
+{
+  "base_seed": 42,
+  "base_config": {
+    "simulation": {
+      "scenario_name": "6G Sub-THz Indoor Hotspot (Illustrative)",
+      "random_seed": 42,
+      "num_samples_sweep": 120,
+      "min_distance_m": 1.0,
+      "max_distance_m": 200.0,
+      "min_frequency_ghz": 1.0,
+      "max_frequency_ghz": 300.0,
+      "num_awgn_symbols": 4000
+    },
+    "transmitter": {
+      "carrier_frequency_ghz": 140.0,
+      "tx_power_dbm": 23.0,
+      "tx_antenna_gain_dbi": 15.0
+    },
+    "receiver": {
+      "rx_antenna_gain_dbi": 10.0,
+      "noise_figure_db": 7.0,
+      "temperature_k": 290.0
+    },
+    "channel": {
+      "bandwidth_mhz": 1000.0,
+      "distance_m": 50.0,
+      "path_loss_exponent": 2.0,
+      "include_atmospheric_loss": true,
+      "snr_sweep_min_db": -10.0,
+      "snr_sweep_max_db": 40.0
+    }
+  },
+  "experiment_counts": {
+    "distance_sweep": 8,
+    "frequency_sweep": 8,
+    "tx_power_sweep": 7,
+    "bandwidth_sweep": 6,
+    "noise_figure_sweep": 6,
+    "total_runs": 35
+  }
+}

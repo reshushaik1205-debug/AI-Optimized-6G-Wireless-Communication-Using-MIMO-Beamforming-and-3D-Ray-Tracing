@@ -1,0 +1,45 @@
+# Default configuration for AI-Optimized 6G Wireless Communication Simulation
+# Phase 1 Baseline + Phase 2 MIMO System Configuration
+
+simulation:
+  scenario_name: "6G Sub-THz Indoor Hotspot (Illustrative)"
+  random_seed: 42
+  num_samples_sweep: 120
+  min_distance_m: 1.0
+  max_distance_m: 200.0
+  min_frequency_ghz: 1.0
+  max_frequency_ghz: 300.0
+  num_awgn_symbols: 4000
+
+transmitter:
+  carrier_frequency_ghz: 140.0    # Sub-THz 6G candidate band (illustrative: 28 - 300 GHz)
+  tx_power_dbm: 23.0              # 200 mW transmit power
+  tx_antenna_gain_dbi: 15.0       # Directional element/subarray gain
+
+receiver:
+  rx_antenna_gain_dbi: 10.0
+  noise_figure_db: 7.0
+  temperature_k: 290.0            # Standard room temperature (290 K)
+
+channel:
+  bandwidth_mhz: 1000.0           # 1 GHz wideband channel
+  distance_m: 50.0                # Tx-Rx separation distance
+  path_loss_exponent: 2.0         # 2.0 = exact free-space; >2.0 = illustrative obstructed/urban
+  include_atmospheric_loss: true  # Simplified sub-THz molecular absorption trend
+  snr_sweep_min_db: -10.0
+  snr_sweep_max_db: 40.0
+
+mimo:
+  num_tx_antennas: 4
+  num_rx_antennas: 4
+  channel_model: "Rayleigh"
+  rician_k_factor_db: 6.0
+  transmission_mode: "Spatial Multiplexing"
+  detector_type: "MMSE"
+  num_symbols_per_stream: 1500
+  num_channel_realizations: 20
+  snr_sweep_min_db: -5.0
+  snr_sweep_max_db: 30.0
+  snr_sweep_steps: 12
+  use_link_budget_snr: true
+  manual_snr_db: 15.0
